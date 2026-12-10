@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "examId": "railway-safety",
+  "id": "my-practice-book",
+  "title": "직접 준비하는 자료 예시",
+  "demo": false,
+  "questions": [{
+    "id": "MY-Q001",
+    "subject_name": "교통법규",
+    "chapter_id": "chapter-1",
+    "chapter_name": "예제 단원",
+    "question": "화면 검증용 문항입니다. 정답 표시용 항목을 고르시오.",
+    "choices": [{"number":1,"text":"오답 표시용 항목"},{"number":2,"text":"정답 표시용 항목"}],
+    "selection_mode": "single",
+    "answer_numbers": [2],
+    "needs_review": false,
+    "explanation": "실제 시험 지식이 없는 가상 예시입니다.",
+    "concept_tags": ["예제 개념"]
+  }]
+}

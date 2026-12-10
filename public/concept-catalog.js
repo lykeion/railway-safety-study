@@ -1,0 +1,2 @@
+function conceptCatalog(){const groups=new Map();for(const q of questions){const n=q.subject_number;let part=groups.get(n);if(!part){part={number:n,title:n+'편 '+q.subject_name,chapters:[]};groups.set(n,part);}if(!part.chapters.some(c=>c.number===q.chapter_number))part.chapters.push({number:q.chapter_number,title:q.chapter_name});}return [...groups.values()].sort((a,b)=>a.number-b.number).map(p=>({...p,chapters:p.chapters.sort((a,b)=>a.number-b.number)}));}
+function conceptQuestionScope(q){return {part:q.subject_number,chapter:q.chapter_number};}

@@ -1,0 +1,8 @@
+{
+  "name": "railway-safety-study",
+  "version": "1.0.0",
+  "private": true,
+  "description": "교재 데이터 없이 시작하는 철교안 전용 로컬 학습 페이지",
+  "scripts": {"start": "node server.cjs", "test": "node --test test/*.test.cjs"},
+  "engines": {"node": ">=22"}
+}
